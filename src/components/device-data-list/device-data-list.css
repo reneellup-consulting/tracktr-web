@@ -1,0 +1,47 @@
+.device-card.card {
+  border: none !important;
+  border-top-left-radius: 10px !important;
+  border-top-right-radius: 10px !important;
+  border-bottom-left-radius: 10px !important;
+  border-bottom-right-radius: 10px !important;
+  margin-bottom: 8px;
+  box-shadow: 0 1px 10px rgb(0 0 0 / 20%), 0 1px 8px rgb(0 0 0 / 20%);
+}
+
+.device-card-body.card-body {
+  background: rgba(56, 55, 56, 0.6);
+  border-top-left-radius: 10px !important;
+  border-top-right-radius: 10px !important;
+  border-bottom-left-radius: 10px !important;
+  border-bottom-right-radius: 10px !important;
+  cursor: pointer;
+}
+
+.device-card-left {
+  display: flex;
+}
+
+/* .device-card-left>span {
+  padding-right: 10px;
+} */
+
+.device-name {
+  font-weight: bolder;
+  font-size: larger;
+}
+
+.device-motion {
+  padding-left: 5px;
+}
+
+.device-motion.moving {
+  color: #70e000;
+}
+
+.device-motion.static {
+  color: #686868;
+}
+
+.device-card-body.card-body:hover {
+  background-color: rgba(75, 75, 75, 0.2);
+}

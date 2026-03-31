@@ -1,0 +1,44 @@
+table {
+  width: 100%;
+}
+
+th {
+  padding: 10px 0;
+}
+
+td {
+  padding: 10px 0;
+  border-bottom: 1px solid #313131;
+}
+
+th.asset {
+  width: 30%;
+}
+
+td.asset {
+  width: 30%;
+}
+
+th.event {
+  width: 50%;
+}
+
+td.event {
+  width: 50%;
+}
+
+th.time {
+  width: 20%;
+}
+
+td.time {
+  width: 20%;
+}
+
+tr.event {
+  cursor: pointer;
+}
+
+tr.event:hover {
+  background-color: rgba(75, 75, 75, 0.2);
+}

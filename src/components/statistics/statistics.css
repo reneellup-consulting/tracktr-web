@@ -1,0 +1,15 @@
+table {
+  width: 100%;
+}
+
+.text-right {
+  text-align: right;
+}
+
+tr.statistics {
+  cursor: pointer;
+}
+
+tr.statistics:hover {
+  background-color: rgba(75, 75, 75, 0.2);
+}

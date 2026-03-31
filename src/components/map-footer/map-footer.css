@@ -1,0 +1,8 @@
+.map-footer__container {
+    display: flex;
+    position: absolute;
+    font-size: small;
+    bottom: 2px;
+    left: 80px;
+    z-index: 100;
+}

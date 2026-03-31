@@ -1,0 +1,205 @@
+.top-nav {
+  position: absolute;
+  height: 82px;
+  width: 100%;
+  top: 0;
+  left: 0;
+  padding: 0 20px;
+  z-index: 99;
+  box-shadow: 0 1px 15px rgb(0 0 0 / 20%), 0 1px 8px rgb(0 0 0 / 20%);
+}
+
+.top-nav.map {
+  background: rgba(36, 34, 36, 0.6);
+}
+
+.top-nav.def {
+  background: rgba(36, 34, 36, 1);
+}
+
+.top-nav__container {
+  display: flex;
+  justify-content: space-between;
+  flex-direction: row;
+  align-items: center;
+  height: 100%;
+}
+
+.top-nav__left {
+  display: flex;
+  align-items: center;
+}
+
+.top-nav__right {
+  display: flex;
+  align-items: center;
+}
+
+.top-nav__logo {
+  width: auto;
+}
+
+.nav-links_container {
+  width: auto;
+}
+
+.sling {
+  margin-right: 10px;
+}
+
+@media only screen and (max-width: 1300px) {
+  .nav-links_container {
+    display: none;
+  }
+  .sling {
+    display: flex !important;
+  }
+}
+
+.nav-link {
+  height: 82px;
+  color: var(--txt-color);
+  transition: all 0.2s ease-in-out;
+}
+
+.nav-link:hover {
+  font-weight: bold;
+  color: var(--txt-color);
+  background: rgba(36, 34, 36, 0.7);
+  transition: all 0.2s ease-in-out;
+}
+
+.nav-link i {
+  font-size: 32px;
+  line-height: 42px;
+}
+
+.nav-link span {
+  margin-left: 1px;
+  font-size: 14px;
+}
+
+a.nav-link {
+  padding-top: 17px;
+  transition: all 0.2s ease-in-out;
+}
+
+a.nav-link.active {
+  color: var(--txt-color);
+  border-bottom: 5px solid var(--main-color);
+  transition: all 0.5s ease-in-out;
+}
+
+.nav:nth-child(1) {
+  padding-left: 10px;
+}
+
+.nav-item {
+  height: 82px;
+}
+
+li.nav-item {
+  padding: 0 0 0;
+}
+
+.user-link_container {
+  width: 50px;
+}
+
+.btn-secondary {
+  color: var(--main-color) !important;
+  background-color: transparent !important;
+  border-color: transparent !important;
+  box-shadow: none !important;
+  padding-bottom: 0;
+}
+
+.btn-secondary i {
+  font-size: 32px;
+  line-height: 42px;
+}
+
+.dropdown-menu {
+  background: rgba(36, 34, 36, 0.9);
+  border: 2px solid rgba(165, 165, 165, 0.15);
+}
+
+.dropdown-item {
+  font-size: 14px;
+  color: var(--txt-color);
+  border-left: 3px solid transparent;
+  transition: all 0.2s ease-in-out;
+}
+
+.dropdown-divider {
+  border-top: 2px solid rgba(165, 165, 165, 0.15);
+}
+
+.dropdown-item:hover {
+  background-color: rgba(0, 0, 0, 0.2);
+  color: var(--main-color);
+  border-left: 3px solid var(--main-color);
+  transition: all 0.2s ease-in-out;
+}
+
+.dropdown-item.email-holder:hover {
+  background-color: rgba(0, 0, 0, 0);
+  color: var(--txt-color);
+  border-left: 3px solid transparent;
+  transition: all 0.2s ease-in-out;
+}
+
+.utc-time__container {
+  padding-left: 10px;
+  align-items: center;
+  width: auto;
+  display: flex;
+}
+
+.user-btn__container {
+  display: flex;
+  align-items: center;
+}
+
+.dropdown:hover {
+  background: rgba(36, 34, 36, 0.7);
+  transition: all 0.2s ease-in-out;
+}
+
+.user-text {
+  text-align: start;
+  font-size: 14px;
+}
+
+.headerDivider {
+  border-left: 2px solid rgba(165, 165, 165, 0.15);
+  height: 60px;
+}
+
+.email-text {
+  color: var(--main-color);
+}
+
+.logout-btn {
+  color: var(--txt-white);
+  text-decoration: none;
+  padding-left: 20px;
+  transition: all 0.2s ease-in-out;
+}
+
+.logout-btn:hover {
+  color: var(--main-color);
+  transition: all 0.2s ease-in-out;
+}
+
+.change-password-btn:hover {
+  color: var(--main-color);
+  transition: all 0.2s ease-in-out;
+}
+
+.account-action-holder:hover {
+  border-left: 3px solid transparent;
+  background-color: rgba(0, 0, 0, 0);
+  color: var(--txt-color);
+  transition: all 0.2s ease-in-out;
+}

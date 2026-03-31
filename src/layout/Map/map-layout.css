@@ -1,0 +1,16 @@
+.layout {
+  color: var(--txt-color);
+}
+
+.layout__content {
+  background-color: var(--second-bg);
+  min-height: 100vh;
+}
+
+.layout__content-main {
+  padding: 0;
+}
+
+#wrapper {
+  position: relative;
+}

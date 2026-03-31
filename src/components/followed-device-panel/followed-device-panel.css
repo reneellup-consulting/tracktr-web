@@ -1,0 +1,192 @@
+.panel-container {
+  position: absolute;
+  width: 393px;
+  top: 6.3rem;
+  right: 5rem;
+  z-index: 40;
+  /* transform: translateX(0%); */
+  transition: all 0.5s ease-in-out;
+}
+
+.panel-container.hide {
+  transform: translatey(-150%);
+  transition: all 0.5s ease-in-out;
+}
+
+.panel-card.card {
+  border: 2px solid rgba(165, 165, 165, 0.15);
+  height: calc(100vh - 135px);
+  border-radius: 20px;
+}
+
+.panel-card-title {
+  display: flex;
+  justify-content: space-between;
+}
+
+.card-body.followed {
+  border-radius: 20px;
+  padding: 0;
+}
+
+.device-name.followed {
+  color: var(--txt-white);
+  padding-top: 0.5rem;
+  padding-left: 1rem;
+}
+
+.btn-group {
+  margin-top: 5px;
+  height: 36px;
+  border-radius: 20px;
+  border: 2px solid rgba(165, 165, 165, 0.15);
+}
+
+.btn-grp-icon i {
+  font-size: medium;
+  color: white;
+}
+
+button.close {
+  margin: 8px 6px 0 6px;
+}
+
+.close {
+  fill: white;
+  width: 30px;
+  height: 30px;
+  margin-left: 10px;
+}
+
+.close:hover {
+  fill: var(--second-color);
+}
+
+.btn-grp-icon.btn.btn-secondary {
+  padding: 8px;
+  line-height: 0;
+}
+
+.btn-grp-icon.btn.btn-secondary:hover {
+  color: var(--second-color) !important;
+  background: rgba(49, 49, 49, 0.7) !important;
+  transition: all 0.2s ease-in-out;
+}
+
+.btn-grp-icon.btn.btn-secondary:nth-child(1):hover {
+  border-top-left-radius: 20px;
+  border-bottom-left-radius: 20px;
+}
+
+.btn-grp-icon.btn.btn-secondary:nth-child(3):hover {
+  border-top-right-radius: 20px;
+  border-bottom-right-radius: 20px;
+}
+
+.btn-grp-icon.btn.btn-secondary.active {
+  background: rgba(49, 49, 49, 0.7) !important;
+  transition: all 0.2s ease-in-out;
+}
+
+.btn-secondary.lh > i {
+  line-height: 0;
+}
+
+.btn-grp-icon.btn.btn-secondary.active > i {
+  color: var(--second-color) !important;
+}
+
+.follow-map-container {
+  position: relative;
+  height: 250px;
+  border-bottom: 1px solid #313131;
+  margin-bottom: 4px;
+}
+
+.gmnoprint a,
+.gmnoprint span,
+.gm-style-cc {
+  display: none;
+}
+
+.gmnoprint div {
+  background: none !important;
+}
+
+.follow-map-card-left {
+  display: flex;
+  padding: 0.5rem 0.8rem;
+  border-top: 1px solid #313131;
+}
+
+.follow-detail-tabs {
+  height: 50px;
+  border-bottom: none;
+  /* border-bottom: 1px solid #313131; */
+}
+
+/* .follow-detail-tabs>li.nav-item {
+  width: 87px;
+} */
+
+.follow-detail-container {
+  padding-bottom: 0 !important;
+}
+.follow-detail-tab-container {
+  height: calc(100vh - 570px);
+}
+.tab-content {
+  /* background: rgba(72, 72, 72, 0.323); */
+  background: rgba(56, 55, 56, 0.6);
+  margin: 0 10px;
+  border-bottom-left-radius: 11px;
+  border-bottom-right-radius: 11px;
+  padding-right: 10px;
+}
+
+.tab-pane {
+  padding: 10px;
+}
+
+.follow-detail-caption {
+  width: 125px;
+}
+
+tr {
+  border-bottom: 1px solid #444444;
+}
+
+tr.no-bottom-border {
+  border-bottom: none;
+  cursor: pointer;
+}
+
+tr.no-bottom-border > td > i:hover {
+  background-color: rgba(75, 75, 75, 0.2);
+}
+
+.speed-chart-container {
+  height: 200px;
+}
+
+.ps__rail-y {
+  width: 5px;
+}
+
+.ps__thumb-y {
+  left: 0;
+  width: 5px;
+  right: 0;
+}
+
+.ps__rail-y:hover > .ps__thumb-y,
+.ps__rail-y:focus > .ps__thumb-y,
+.ps__rail-y.ps--clicking .ps__thumb-y {
+  width: 5px;
+  left: 0;
+}
+
+.show-address:hover {
+  text-decoration: underline;
+  cursor: pointer;
+}

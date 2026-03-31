@@ -1,0 +1,1292 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,300;0,400;0,600;0,700;1,400&display=swap');
+@import "./vendor/react-datepicker.css";
+:root {
+  --main-bg: #373737;
+  --second-bg: #1c1f22;
+  --txt-color: #f8f9fa;
+  --txt-white: #fff;
+  --txt-gray: #adb5bd;
+  --main-color: #ffba08;
+  --second-color: #faa307;
+  --box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+
+  --main-bg-light: #ffffff;
+  --second-bg-light: #fafafb;
+  --txt-color-light: #455560;
+  --box-shadow-light: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+
+  --main-bg-dark: #2d2d2d;
+  --second-bg-dark: #202020;
+  --txt-color-dark: #bbbbbb;
+  --box-shadow-dark: rgba(0, 0, 0, 0.2) 0px 5px 10px;
+
+  --main-color-blue: #349eff;
+  --second-color-blue: #62b4ff;
+
+  --main-color-red: #fb0b12;
+  --second-color-red: #ff4a6b;
+
+  --main-color-cyan: #10d4d2;
+  --second-color-cyan: #2ae9e6;
+
+  --main-color-green: #019707;
+  --second-color-green: #4caf50;
+
+  --main-color-orange: #d68102;
+  --second-color-orange: #fca11a;
+
+  --sidebar-width: 300px;
+  --border-radius: 15px;
+  --topnav-height: 110px;
+  --transition-cubic: cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  background-color: var(--main-bg-dark);
+  font-family: 'Nunito', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  letter-spacing: 0.7px;
+  overflow: hidden;
+}
+
+h1 {
+  font-size: 1.75rem;
+  padding-bottom: 10px;
+  display: inline-block;
+}
+@media (max-width: 767px) {
+  h1 {
+    font-size: 1.3rem;
+    padding-top: 0.5rem;
+  }
+}
+h2 {
+  font-size: 1.4rem;
+}
+@media (max-width: 767px) {
+  h2 {
+    font-size: 1.1rem;
+  }
+}
+h3 {
+  font-size: 1.3rem;
+  font-size: 1.2rem;
+}
+@media (max-width: 767px) {
+  h3 {
+    font-size: 1rem;
+  }
+}
+h4 {
+  font-size: 1.15rem;
+}
+@media (max-width: 767px) {
+  h4 {
+    font-size: 0.9rem;
+  }
+}
+h5 {
+  font-size: 1.1rem;
+}
+@media (max-width: 767px) {
+  h5 {
+    font-size: 0.9rem;
+  }
+}
+h6 {
+  font-size: 1rem;
+}
+@media (max-width: 767px) {
+  h6 {
+    font-size: 0.85rem;
+  }
+}
+hr {
+  border-top: 1px solid;
+}
+
+.light-background {
+  background-color: var(--main-bg-light);
+  color: #000;
+}
+
+.dark-background {
+  background-color: var(--main-bg-dark);
+  color: #fff;
+}
+
+.fixed-background {
+  background: linear-gradient(rgba(21, 21, 22, 0.6), rgba(21, 21, 22, 0.6)),
+    url(../../assets/images/login/logistics-lg.jpg) no-repeat 50% fixed;
+  background-size: cover;
+  width: 100%;
+  height: 100%;
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+}
+
+body.background main {
+  height: 100%;
+}
+
+body.background main .container {
+  height: 100%;
+}
+
+input:-webkit-autofill {
+  animation-name: autofill;
+  animation-fill-mode: both;
+  -webkit-text-fill-color: #8f8f8f !important;
+  -webkit-box-shadow: 0 0 0 1000px #151516 inset !important;
+  box-shadow: 0 0 0 1000px #151516 inset !important;
+}
+
+::selection {
+  background: #3c362f;
+}
+a {
+  color: #8f8f8f;
+  transition: color 0.2s;
+  text-decoration: none;
+  font-size: 12.8px;
+}
+
+a:hover {
+  color: var(--second-color);
+}
+
+.simple-card {
+  display: flex;
+  flex-direction: row;
+  border: initial !important;
+  background-color: transparent;
+  box-shadow: 0 1px 15px rgb(0 0 0 / 10%), 0 1px 8px rgb(0 0 0 / 10%);
+}
+
+.simple-card .image-side {
+  width: 40%;
+  border-top-left-radius: 0.75rem;
+  border-bottom-left-radius: 0.75rem;
+  background: url(../../assets/images/login/logistics.jpg) no-repeat top;
+  background-size: cover;
+  padding: 80px 40px;
+  box-shadow: 0 1px 15px rgb(0 0 0 / 20%), 0 1px 8px rgb(0 0 0 / 20%);
+}
+
+.simple-card .form-side {
+  width: 60%;
+  padding: 80px;
+  border-top-right-radius: 0.75rem;
+  border-bottom-right-radius: 0.75rem;
+  background-color: #151516;
+}
+
+.logo-single {
+  width: 236px;
+  height: 72px;
+  background: url(../../assets/svg/other-logo.svg) no-repeat;
+  background-position: 50%;
+  display: inline-block;
+  margin-bottom: 60px;
+}
+
+.card-title {
+  font-size: 1.1rem;
+  color: var(--txt-gray);
+}
+
+.btn-primary {
+  background-color: var(--main-color) !important;
+  border-color: var(--second-color) !important;
+  color: var(--txt-white) !important;
+}
+
+.btn-lg:hover {
+  background-color: rgba(255, 186, 8, 0.9) !important;
+}
+
+.btn-lg {
+  line-height: 1.5;
+  font-weight: 700;
+  font-size: 1rem !important;
+  letter-spacing: 0.05rem;
+  padding: 0.6rem 2.5rem;
+  border-radius: 50px;
+}
+
+.btn-shadow {
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.15), 0 1px 3px 1px rgba(0, 0, 0, 0.15) !important;
+}
+
+.form-group {
+  margin-bottom: 1rem;
+}
+
+.has-float-label {
+  display: block;
+  position: relative;
+}
+
+.has-float-label label {
+  position: absolute;
+  cursor: text;
+  font-size: 80%;
+  opacity: 1;
+  top: -0.4em;
+  left: 0.75rem;
+  color: hsla(0, 0%, 56.1%, 0.7);
+  z-index: 3;
+  line-height: 1;
+  padding: 0 1px;
+}
+
+.has-float-label label:after {
+  content: ' ';
+  display: block;
+  position: absolute;
+  background: #151516;
+  height: 5px;
+  top: 3px;
+  left: -0.2em;
+  right: -0.2em;
+  z-index: -1;
+}
+
+.form-control {
+  border-radius: 0.1rem;
+  outline: initial !important;
+  box-shadow: none !important;
+  font-size: 0.8rem;
+  border: 1px solid #424242;
+  background: rgb(32, 32, 32, 0.42);
+  color: #8f8f8f;
+  height: auto;
+  padding: 0.5rem 0.75rem;
+  line-height: 1;
+}
+
+.form-control:focus {
+  background: rgb(32, 32, 32, 0.42);
+  border: 1px solid rgba(255, 185, 8, 0.6);
+  color: #8f8f8f;
+}
+
+.text-small {
+  font-size: 0.76rem;
+  line-height: 0.9rem;
+}
+
+.font-weight-bold {
+  font-weight: 700 !important;
+  color: var(--txt-color);
+}
+
+.font-weight-medium {
+  font-weight: 500;
+}
+
+.display-1 {
+  font-size: 6rem;
+}
+
+.invalid-feedback:before {
+  content: '';
+  position: absolute;
+  left: -2.5px;
+  margin-left: 50%;
+  width: 10px;
+  height: 5px;
+  border-left: 5px solid transparent;
+  border-right: 5px solid transparent;
+  top: -5px;
+  border-bottom: 5px solid var(--main-color-orange);
+}
+
+.invalid-feedback {
+  border-radius: 10rem;
+  padding: 0.5rem 1rem;
+  font-size: 0.76rem;
+  color: #8f8f8f;
+  background: #242224;
+  border: 1px solid var(--main-color-orange);
+  text-align: center;
+  width: unset !important;
+  position: absolute;
+  z-index: 4;
+  margin-top: -0.5rem;
+  left: 50%;
+  transform: translateX(-50%);
+  box-shadow: 0 1px 15px rgb(0 0 0 / 10%), 0 1px 8px rgb(0 0 0 / 10%);
+}
+
+.invalid-feedback:after {
+  content: '';
+  position: absolute;
+  left: -2.5px;
+  margin-left: 50%;
+  width: 10px;
+  height: 5px;
+  border-left: 5px solid transparent;
+  border-right: 5px solid transparent;
+}
+
+.scrollbar-container {
+  margin-right: -9px;
+  /* padding-right: 9px; */
+  position: relative;
+  height: 100%;
+}
+
+.custom-control-input:focus ~ .custom-control-label::before {
+  box-shadow: initial !important;
+  border: 1px solid #c0c0c0 !important;
+}
+
+.custom-control-label::before {
+  border: 1px solid #c0c0c0;
+  background: initial;
+}
+
+.custom-checkbox
+  .custom-control-input:indeterminate
+  ~ .custom-control-label::before {
+  background-color: var(--main-color-orange);
+}
+
+.custom-control-input:checked ~ .custom-control-label::before {
+  background-color: var(--main-color-orange);
+  box-shadow: initial !important;
+  border: 1px solid var(--main-color-orange);
+}
+
+.custom-checkbox .custom-control-input:checked ~ .custom-control-label::before,
+.custom-radio .custom-control-input:checked ~ .custom-control-label::before {
+  background-color: var(--main-color-orange);
+  box-shadow: initial !important;
+}
+
+.custom-checkbox .custom-control-input:checked ~ .custom-control-label::before,
+.custom-radio .custom-control-input:checked ~ .custom-control-label::before {
+  background-color: var(--main-color-orange);
+  box-shadow: initial !important;
+}
+
+.custom-control-label.indeterminate::after {
+  background-image: url("data:image/svg+xml;charset=utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 4'%3E%3Cpath stroke='%23D0D0D0' d='M0 2h4'/%3E%3C/svg%3E");
+}
+
+.disable-text-selection {
+  -webkit-touch-callout: none;
+  -webkit-user-select: none;
+  -khtml-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+}
+
+/* Nav Tabs */
+.nav-tabs .nav-link {
+  border: initial;
+  padding-top: 1rem;
+  cursor: pointer;
+  text-align: center;
+}
+
+.nav-tabs .nav-link {
+  height: 50px;
+  width: 87px;
+}
+
+.nav-tabs .nav-link.active {
+  background: rgba(56, 55, 56, 0.6);
+  color: var(--main-color);
+  border-bottom: none;
+}
+
+/* :nth-child(1) */
+.nav-tabs a.active.nav-link:before {
+  content: ' ';
+  background: var(--main-color);
+  border-radius: 10px;
+  position: absolute;
+  width: 75px;
+  height: 3px;
+  top: 349px;
+  /* margin-left: 1.14rem; */
+  transform: translateX(-20%);
+}
+
+.nav-tabs a.active.first.nav-link:before {
+  content: ' ';
+  background: var(--main-color);
+  border-radius: 10px;
+  position: absolute;
+  width: 75px;
+  height: 3px;
+  top: 349px;
+  margin-left: 0.7rem;
+  transform: translateX(-45%);
+}
+
+.nav-tabs .nav-link:hover {
+  background: rgba(56, 55, 56, 0.6);
+  /* color: var(--second-color); */
+  font-weight: 400;
+  border: initial;
+}
+
+
+/* react-select */
+.react-select,
+.react-select__value-container {
+  outline: initial !important;
+  box-shadow: none !important;
+}
+.react-select__value-container {
+  background: rgb(32, 32, 32, 0.42) !important;
+  padding: 2px 0.75rem 2px 9px !important;
+}
+.react-select .react-select__multi-value__label,
+.react-select .react-select__single-value {
+  bottom: auto !important;
+}
+.react-select .react-select__dropdown-indicator {
+  color: #707070;
+}
+.react-select .react-select__menu-list {
+  padding-bottom: 0;
+  padding-top: 0;
+}
+.react-select .react-select__multi-value__label,
+.react-select .react-select__single-value {
+  color: #8f8f8f;
+}
+.react-select .react-select__clear-indicator,
+.react-select .react-select__control--is-focused .react-select__clear-indicator,
+.react-select
+  .react-select__control--is-focused
+  .react-select__dropdown-indicator,
+.react-select .react-select__dropdown-indicator {
+  outline: initial;
+  box-shadow: none;
+}
+.react-select .react-select__clear-indicator:active,
+.react-select .react-select__clear-indicator:focus,
+.react-select .react-select__clear-indicator:hover,
+.react-select
+  .react-select__control--is-focused
+  .react-select__clear-indicator:active,
+.react-select
+  .react-select__control--is-focused
+  .react-select__clear-indicator:focus,
+.react-select
+  .react-select__control--is-focused
+  .react-select__clear-indicator:hover,
+.react-select
+  .react-select__control--is-focused
+  .react-select__dropdown-indicator:active,
+.react-select
+  .react-select__control--is-focused
+  .react-select__dropdown-indicator:focus,
+.react-select
+  .react-select__control--is-focused
+  .react-select__dropdown-indicator:hover,
+.react-select .react-select__dropdown-indicator:active,
+.react-select .react-select__dropdown-indicator:focus,
+.react-select .react-select__dropdown-indicator:hover {
+  color: var(--main-color) !important;
+}
+.react-select__control {
+  border-radius: 0.1rem !important;
+  border: 1px solid #424242 !important;
+  background: rgb(32, 32, 32, 0.42) !important;
+  outline: initial !important;
+  box-shadow: none !important;
+}
+.react-select__indicator-separator {
+  display: none;
+}
+.react-select__dropdown-indicator svg {
+  width: 15px;
+  height: 15px;
+}
+.react-select__option {
+  background: #242224 !important;
+  color: #8f8f8f !important;
+}
+.react-select__option--is-selected,
+.react-select__option:active,
+.react-select__option:hover {
+  background: var(--main-color) !important;
+  color: #d0d0d0 !important;
+}
+.react-select__control--is-focused {
+  border-color: rgba(255, 185, 8, 0.6) !important;
+}
+.react-select__multi-value {
+  background: transparent !important;
+  border: 1px solid #424242 !important;
+}
+.react-select__multi-value__remove:active,
+.react-select__multi-value__remove:hover {
+  background: transparent !important;
+  color: var(--main-color) !important;
+}
+.react-select .react-select__menu {
+  border-radius: 0.1rem !important;
+  z-index: 20 !important;
+  box-shadow: none !important;
+  margin-top: -1px !important;
+  background-color: rgb(32, 32, 32) !important;
+  border: 1px solid rgba(255, 185, 8, 0.6) !important;
+  border-top: initial !important;
+  border-top-width: 1px !important;
+}
+.react-select__option—is-focused {
+  background: var(--main-color) !important;
+  color: #d0d0d0 !important;
+}
+.react-select__single-value {
+  bottom: 0 !important;
+  top: 50% !important;
+  padding-top: 2px !important;
+}
+
+/* React-Contexify */
+.react-contexify {
+  position: fixed;
+  opacity: 0;
+  -webkit-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+  background-color: #fff;
+  box-sizing: border-box;
+  /* box-shadow: 0 10px 30px -5px rgba(0, 0, 0, 0.3); */
+  /* border-radius: 6px; */
+  /* padding: 6px 0; */
+  min-width: 200px;
+  z-index: 100;
+}
+.react-contexify__submenu--is-open,
+.react-contexify__submenu--is-open > .react-contexify__item__content {
+  color: var(--txt-color);
+  background-color: #4393e6;
+}
+.react-contexify__submenu--is-open > .react-contexify__submenu {
+  pointer-events: auto;
+  opacity: 1;
+}
+.react-contexify .react-contexify__submenu {
+  position: absolute;
+  top: -6px;
+  pointer-events: none;
+  transition: opacity 0.275s;
+}
+.react-contexify__submenu-arrow {
+  margin-left: auto;
+  font-size: 12px;
+}
+.react-contexify__separator {
+  width: 100%;
+  height: 1px;
+  cursor: default;
+  margin: 4px 0;
+  background-color: rgba(0, 0, 0, 0.2);
+}
+.react-contexify__will-leave--disabled {
+  pointer-events: none;
+}
+.react-contexify__item {
+  cursor: pointer;
+  position: relative;
+  font-size: 14px;
+  color: var(--txt-color);
+  /* border-left: 3px solid transparent; */
+  transition: all 0.2s ease-in-out;
+}
+.react-contexify__item:not(.react-contexify__item--disabled):focus {
+  outline: 0;
+}
+.react-contexify__item:not(.react-contexify__item--disabled):focus
+  > .react-contexify__item__content,
+.react-contexify__item:not(.react-contexify__item--disabled):hover
+  > .react-contexify__item__content {
+  /* color: var(--txt-color);
+  background-color: #4393e6; */
+  background-color: rgba(0, 0, 0, 0.2);
+  color: var(--main-color);
+  /* border-left: 3px solid var(--main-color); */
+  transition: all 0.2s ease-in-out;
+}
+.react-contexify__item:not(.react-contexify__item--disabled):hover
+  > .react-contexify__submenu {
+  pointer-events: auto;
+  opacity: 1;
+}
+.react-contexify__item--disabled {
+  cursor: default;
+  opacity: 0.5;
+}
+.react-contexify__item__content {
+  padding: 6px 12px 6px 0;
+  display: flex;
+  align-items: center;
+  white-space: nowrap;
+  color: #333;
+  position: relative;
+}
+.react-contexify__theme--dark,
+.react-contexify__theme--dark .react-contexify__submenu {
+  background: rgba(36, 34, 36, 0.9);
+  border: 2px solid rgba(165, 165, 165, 0.15);
+}
+.react-contexify__theme--dark .react-contexify__separator {
+  background-color: #eee;
+}
+.react-contexify__theme--dark .react-contexify__item__content {
+  color: var(--txt-color);
+}
+.react-contexify__theme--light .react-contexify__separator {
+  background-color: #eee;
+}
+.react-contexify__theme--light
+  .react-contexify__item:not(.react-contexify__item--disabled):focus
+  > .react-contexify__item__content,
+.react-contexify__theme--light
+  .react-contexify__item:not(.react-contexify__item--disabled):hover
+  > .react-contexify__item__content,
+.react-contexify__theme--light .react-contexify__submenu--is-open,
+.react-contexify__theme--light
+  .react-contexify__submenu--is-open
+  > .react-contexify__item__content {
+  color: #4393e6;
+  background-color: #e0eefd;
+}
+.react-contexify__theme--light .react-contexify__item__content {
+  color: #666;
+}
+@-webkit-keyframes react-contexify__scaleIn {
+  0% {
+    opacity: 0;
+    transform: scale3d(0.3, 0.3, 0.3);
+  }
+  to {
+    opacity: 1;
+  }
+}
+@keyframes react-contexify__scaleIn {
+  0% {
+    opacity: 0;
+    transform: scale3d(0.3, 0.3, 0.3);
+  }
+  to {
+    opacity: 1;
+  }
+}
+@-webkit-keyframes react-contexify__scaleOut {
+  0% {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+    transform: scale3d(0.3, 0.3, 0.3);
+  }
+}
+@keyframes react-contexify__scaleOut {
+  0% {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+    transform: scale3d(0.3, 0.3, 0.3);
+  }
+}
+.react-contexify__will-enter--scale {
+  transform-origin: top left;
+  -webkit-animation: react-contexify__scaleIn 0.3s;
+  animation: react-contexify__scaleIn 0.3s;
+}
+.react-contexify__will-leave--scale {
+  transform-origin: top left;
+  -webkit-animation: react-contexify__scaleOut 0.3s;
+  animation: react-contexify__scaleOut 0.3s;
+}
+@-webkit-keyframes react-contexify__fadeIn {
+  0% {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes react-contexify__fadeIn {
+  0% {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@-webkit-keyframes react-contexify__fadeOut {
+  0% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  to {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+}
+@keyframes react-contexify__fadeOut {
+  0% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  to {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+}
+.react-contexify__will-enter--fade {
+  -webkit-animation: react-contexify__fadeIn 0.3s ease;
+  animation: react-contexify__fadeIn 0.3s ease;
+}
+.react-contexify__will-leave--fade {
+  -webkit-animation: react-contexify__fadeOut 0.3s ease;
+  animation: react-contexify__fadeOut 0.3s ease;
+}
+@-webkit-keyframes react-contexify__flipInX {
+  0% {
+    transform: perspective(800px) rotateX(45deg);
+  }
+  to {
+    transform: perspective(800px);
+  }
+}
+@keyframes react-contexify__flipInX {
+  0% {
+    transform: perspective(800px) rotateX(45deg);
+  }
+  to {
+    transform: perspective(800px);
+  }
+}
+@-webkit-keyframes react-contexify__flipOutX {
+  0% {
+    transform: perspective(800px);
+  }
+  to {
+    transform: perspective(800px) rotateX(45deg);
+    opacity: 0;
+  }
+}
+@keyframes react-contexify__flipOutX {
+  0% {
+    transform: perspective(800px);
+  }
+  to {
+    transform: perspective(800px) rotateX(45deg);
+    opacity: 0;
+  }
+}
+.react-contexify__will-enter--flip {
+  -webkit-animation: react-contexify__flipInX 0.3s;
+  animation: react-contexify__flipInX 0.3s;
+}
+.react-contexify__will-enter--flip,
+.react-contexify__will-leave--flip {
+  -webkit-backface-visibility: visible !important;
+  backface-visibility: visible !important;
+  transform-origin: top center;
+}
+.react-contexify__will-leave--flip {
+  -webkit-animation: react-contexify__flipOutX 0.3s;
+  animation: react-contexify__flipOutX 0.3s;
+}
+@-webkit-keyframes react-contexify__slideIn {
+  0% {
+    opacity: 0;
+    transform: scaleY(0.3);
+  }
+  to {
+    opacity: 1;
+  }
+}
+@keyframes react-contexify__slideIn {
+  0% {
+    opacity: 0;
+    transform: scaleY(0.3);
+  }
+  to {
+    opacity: 1;
+  }
+}
+@-webkit-keyframes react-contexify__slideOut {
+  0% {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+    transform: scaleY(0.3);
+  }
+}
+@keyframes react-contexify__slideOut {
+  0% {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+    transform: scaleY(0.3);
+  }
+}
+.react-contexify__will-enter--slide {
+  transform-origin: top center;
+  -webkit-animation: react-contexify__slideIn 0.3s;
+  animation: react-contexify__slideIn 0.3s;
+}
+.react-contexify__will-leave--slide {
+  transform-origin: top center;
+  -webkit-animation: react-contexify__slideOut 0.3s;
+  animation: react-contexify__slideOut 0.3s;
+}
+
+/* button */
+button {
+  color: #8f8f8f;
+  outline: initial !important;
+}
+.btn-arrow {
+  border-radius: 30px !important;
+  width: 42px;
+  height: 42px;
+  line-height: 24px;
+}
+.btn-arrow,
+.btn-arrow i {
+  display: inline-block;
+  text-align: center;
+}
+.btn-arrow i {
+  font-size: 15px;
+}
+.btn-sm.btn-arrow {
+  width: 34px;
+  height: 34px;
+  line-height: 17px;
+}
+.btn-sm.btn-arrow i {
+  font-size: 13px;
+  line-height: 10px;
+}
+.btn {
+  /* border-radius: 30px; */
+  outline: initial !important;
+  box-shadow: none !important;
+  font-size: 0.8rem;
+  padding: 0.5rem 1.25rem;
+}
+.btn,
+.btn-shadow {
+  transition: background-color box-shadow 0.1s linear;
+}
+.btn-shadow {
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.15), 0 1px 3px 1px rgba(0, 0, 0, 0.15) !important;
+}
+.btn-shadow:focus,
+.btn-shadow:hover {
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.15), 0 4px 6px 2px rgba(0, 0, 0, 0.15) !important;
+}
+.btn-empty {
+  background: transparent !important;
+}
+.btn-group-lg > .btn,
+.btn-group-sm > .btn,
+.btn-lg {
+  border-radius: 50px;
+}
+.btn.default {
+  border-radius: 0.1rem;
+}
+.btn-primary {
+  background-color: #ffba08;
+  border-color: #ffba08;
+  color: #d0d0d0;
+}
+.btn-primary:hover {
+  color: #d0d0d0;
+  background-color: #faa307;
+  border-color: #faa307;
+}
+
+.btn-dark {
+  color: #e4e4e4;
+  background-color: #8d8d8d;
+  border-color: #8d8d8d;
+}
+.btn-dark:hover {
+  color: #e4e4e4;
+  background-color: grey;
+  border-color: grey;
+}
+
+.default-splitter {
+  --default-splitter-line-size: 5px !important;
+  --default-splitter-line-color: rgba(149, 157, 165, 0.2) !important;
+  --default-splitter-line-hover-color: rgba(149, 157, 165, 0.585) !important;
+}
+
+input[type='date']::-webkit-calendar-picker-indicator {
+  filter: invert(48%) sepia(30%) saturate(0%) hue-rotate(203deg) brightness(90%)
+    contrast(95%);
+}
+
+input[type='time']::-webkit-calendar-picker-indicator {
+  filter: invert(48%) sepia(30%) saturate(0%) hue-rotate(203deg) brightness(90%)
+    contrast(95%);
+}
+
+input[type='date']::-webkit-calendar-picker-indicator:hover {
+  filter: invert(60%) sepia(100%) saturate(1854%) hue-rotate(3deg)
+    brightness(107%) contrast(106%);
+}
+
+input[type='time']::-webkit-calendar-picker-indicator:hover {
+  filter: invert(60%) sepia(100%) saturate(1854%) hue-rotate(3deg)
+    brightness(107%) contrast(106%);
+}
+
+input::-webkit-datetime-edit-day-field:focus,
+input::-webkit-datetime-edit-month-field:focus,
+input::-webkit-datetime-edit-year-field:focus,
+input::-webkit-datetime-edit-hour-field:focus,
+input::-webkit-datetime-edit-minute-field:focus,
+input::-webkit-datetime-edit-ampm-field:focus {
+  background-color: #3c362f;
+  outline: none;
+}
+
+/* React Datepicker */
+
+.react-datepicker {
+  background-color: #232223 !important;
+  border: #424242 !important;
+}
+.react-datepicker-time__header,
+.react-datepicker__current-month {
+  text-align: center;
+}
+.react-datepicker__input-container input:focus {
+  border-color: rgba(255, 185, 8, 0.6) !important;
+}
+.react-datepicker-popper {
+  z-index: 20 !important;
+}
+.react-datepicker-wrapper,
+.react-datepicker__input-container {
+  width: 100% !important;
+}
+.react-datepicker__input-container input {
+  background-color: #232223 !important;
+  font-size: 0.8rem !important;
+  width: 100% !important;
+  outline: initial !important;
+  padding: 0.5rem 0.75rem !important;
+  line-height: 1;
+}
+.react-datepicker,
+.react-datepicker__input-container input {
+  border: 1px solid #424242 !important;
+  border-radius: 0.1rem !important;
+}
+.react-datepicker {
+  font-family: 'Nunito', sans-serif;
+}
+.react-datepicker__header {
+  background-color: #232223 !important;
+  border-bottom: initial !important;
+}
+.react-datepicker__day,
+.react-datepicker__day-name,
+.react-datepicker__time-name {
+  width: 35px !important;
+  height: 35px !important;
+  line-height: 2.3rem !important;
+  border-radius: 0 !important;
+  margin: 0 !important;
+  outline: initial !important;
+}
+.react-datepicker__day:hover {
+  background: #424242;
+}
+.react-datepicker__day--keyboard-selected,
+.react-datepicker__day--keyboard-selected:hover {
+  background: rgba(255, 185, 8, 0.6);
+}
+.react-datepicker__day--keyboard-selected {
+  background: rgba(255, 185, 8, 0.6) !important;
+  color: #d0d0d0 !important;
+}
+
+.react-datepicker-popper {
+  width: 331px;
+}
+
+.react-datepicker-popper[data-placement^='bottom'] .react-datepicker__triangle {
+  border-bottom-color: #242224 !important;
+}
+.react-datepicker-popper[data-placement^='bottom']
+  .react-datepicker__triangle:before {
+  border-bottom-color: #424242 !important;
+}
+.react-datepicker-time__header,
+.react-datepicker__current-month,
+.react-datepicker__day,
+.react-datepicker__day-name,
+.react-datepicker__input-container input,
+.react-datepicker__time-name {
+  color: #8f8f8f !important;
+}
+.react-datepicker__time-container {
+  border-left: 1px solid #424242 !important;
+  width: 71px !important;
+}
+.react-datepicker__time-container .react-datepicker__time {
+  background-color: #232223 !important;
+  color: #8f8f8f !important;
+}
+.react-datepicker__day--in-range,
+.react-datepicker__day--in-selecting-range,
+.react-datepicker__day--selected {
+  color: #d0d0d0 !important;
+}
+.react-datepicker-popper[data-placement^='top'] .react-datepicker__triangle,
+.react-datepicker__month-read-view--down-arrow,
+.react-datepicker__month-year-read-view--down-arrow,
+.react-datepicker__year-read-view--down-arrow {
+  border-top-color: #242224 !important;
+}
+.react-datepicker-popper[data-placement^='top']
+  .react-datepicker__triangle:before,
+.react-datepicker__month-read-view--down-arrow:before,
+.react-datepicker__month-year-read-view--down-arrow:before,
+.react-datepicker__year-read-view--down-arrow:before {
+  border-top-color: #424242 !important;
+}
+
+.react-datepicker__time-container
+  .react-datepicker__time
+  .react-datepicker__time-box
+  ul.react-datepicker__time-list
+  li.react-datepicker__time-list-item:hover {
+  background: #1d1a1d !important;
+}
+.react-datepicker__time-container
+  .react-datepicker__time
+  .react-datepicker__time-box
+  ul.react-datepicker__time-list
+  li.react-datepicker__time-list-item {
+  text-align: center;
+}
+.react-datepicker__time-container
+  .react-datepicker__time
+  .react-datepicker__time-box
+  ul.react-datepicker__time-list
+  li.react-datepicker__time-list-item--selected:hover {
+  background: rgba(255, 185, 8, 0.6) !important;
+}
+.react-datepicker__triangle {
+  left: 30px !important;
+  transform: none !important;
+}
+.react-datepicker__day--in-range,
+.react-datepicker__day--in-selecting-range,
+.react-datepicker__day--selected {
+  background: rgba(255, 185, 8, 0.6) !important;
+  border-radius: 0.1rem !important;
+}
+.react-datepicker__day--in-selecting-range:not(.react-datepicker__day--in-range) {
+  background: #424242 !important;
+}
+.react-datepicker.embedded {
+  border: initial !important;
+  width: 100% !important;
+}
+.react-datepicker.embedded .react-datepicker__day,
+.react-datepicker.embedded .react-datepicker__day-name,
+.react-datepicker.embedded .react-datepicker__time-name {
+  width: 14.28% !important;
+}
+.react-datepicker.embedded .react-datepicker__month-container {
+  width: 100% !important;
+}
+.react-datepicker__time-container
+  .react-datepicker__time
+  .react-datepicker__time-box {
+  width: 85px !important;
+}
+.react-datepicker__time-container
+  .react-datepicker__time
+  .react-datepicker__time-box
+  ul.react-datepicker__time-list {
+  padding-left: 0 !important;
+  padding-right: 30px !important;
+}
+.react-datepicker__time-container
+  .react-datepicker__time
+  .react-datepicker__time-box
+  ul.react-datepicker__time-list
+  li.react-datepicker__time-list-item--selected {
+  background: rgba(255, 185, 8, 0.6) !important;
+}
+.react-datepicker__day--today {
+  font-weight: 400 !important;
+  background: #424242;
+  color: #d0d0d0 !important;
+}
+.rtl
+  .react-datepicker__time-container
+  .react-datepicker__time
+  .react-datepicker__time-box
+  ul.react-datepicker__time-list {
+  padding-left: 30px !important;
+  padding-right: 0 !important;
+}
+.rtl .datepicker-dropdown {
+  right: auto;
+}
+
+/* RC Slider */
+.rc-slider-tooltip {
+  background: #232223 !important;
+  color: #8f8f8f !important;
+  border: 1px solid #424242 !important;
+  border-radius: 0.1rem !important;
+  font-size: 0.7rem;
+  text-align: center !important;
+  top: -370% !important;
+  bottom: unset !important;
+  padding: 5px !important;
+  transform: translateX(-50%) !important;
+  width: 100px;
+}
+.rc-slider-handle {
+  width: 20px !important;
+  height: 20px !important;
+  border-radius: 20px !important;
+  background: #242224 !important;
+  cursor: default !important;
+  border: 1px solid #424242 !important;
+  box-shadow: none !important;
+}
+
+.rc-slider-handle:active {
+  background-color: #faa307 !important;
+  transition: 0.1s ease-out;
+}
+.rc-slider-handle:hover {
+  background-color: #faa307 !important;
+  transition: all 0.5s ease-in-out;
+}
+.rc-slider-rail,
+.rc-slider-step,
+.rc-slider-track {
+  height: 7px !important;
+}
+.rc-slider-rail {
+  border: 1px solid #424242 !important;
+  background: #242224 !important;
+}
+.rc-slider-handle {
+  margin-top: -7px !important;
+  cursor: pointer !important;
+}
+.rc-slider-track {
+  background: #faa307 !important;
+}
+
+.react-jinke-music-player-play-icon {
+  cursor: pointer;
+}
+
+.react-jinke-music-player-play-icon:active,
+.react-jinke-music-player-play-icon:hover {
+  fill: #faa307;
+  transition: all 0.5s ease-in-out;
+}
+
+/* Maps Infowindow */
+.gm-style-iw {
+	width: 250px !important;
+	/* top: 15px !important;
+	left: 0px !important; */
+	background-color: rgb(38, 37, 37) !important;
+	box-shadow: 0 1px 6px rgba(178, 178, 178, 0.6);
+	border: 1px solid #007bff;
+	border-radius: 2px 2px 10px 10px;
+}
+
+.gm-style .gm-style-iw-tc {
+  filter: none;
+}
+
+.gm-style .gm-style-iw-tc::before {
+  background: #007bff;
+  clip-path: polygon(0% 0%,50% 110%,100% 0%);
+  content: '';
+  height: 12px;
+  left: 0;
+  position: absolute;
+  top: -1px;
+  width: 25px;
+}
+
+.gm-style .gm-style-iw-tc::after {
+  background: rgb(38, 37, 37);
+  clip-path: polygon(5% 0%,50% 90%,92% 0%);
+  content: '';
+  height: 12px;
+  left: 0;
+  position: absolute;
+  top: -1px;
+  width: 25px;
+}
+
+.gm-style .gm-style-iw-d {
+  overflow: auto !important;
+}
+
+.poi-info-window div, .poi-info-window a {
+  color: #dee2e6;
+  font-family: Roboto,Arial;
+  font-size: 13px;
+  background-color: rgb(38, 37, 37);
+  -moz-user-select: text;
+  -webkit-user-select: text;
+  -ms-user-select: text;
+  user-select: text;
+}
+
+.gm-ui-hover-effect>span {
+  background-color: white;
+}
+
+/* Apex Charts Toolbar */
+
+.apexcharts-toolbar {
+  padding: 0px 0px 2px 6px !important;
+}

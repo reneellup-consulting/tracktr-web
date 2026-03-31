@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 19 19">
+    <g id="Group_110" data-name="Group 110" transform="translate(-837.09 169.356) rotate(-45)">
+      <path id="Path_86" data-name="Path 86" d="M706.089,484.75h0l8.738-3.221a1.815,1.815,0,0,1,.53-.088.42.42,0,0,1,.383.176.628.628,0,0,1,.088.353,1.58,1.58,0,0,1-.118.471c-.971,2.677-2.074,6.237-3.221,8.723l-.294-.059c-.162-1.133-.382-2.4-.47-3.5a2.085,2.085,0,0,0-2.059-2.074l-3.516-.47h-.03l-.029-.279Z" fill-rule="evenodd"/>
+      <path id="Path_87" data-name="Path 87" d="M718.829,483.632l-8.149,2.986,2.868.368a2.36,2.36,0,0,1,2.368,2.368l.4,2.9L719.3,484.1a.877.877,0,0,0,.089-.353c0-.088,0-.147-.029-.176,0-.029-.059-.029-.148-.029a1.161,1.161,0,0,0-.383.088Z" transform="translate(-3.884 -1.78)" fill-rule="evenodd"/>
+    </g>
+    <g id="Ellipse_4" data-name="Ellipse 4" fill="none" stroke-width="1">
+      <circle cx="9.5" cy="9.5" r="9" fill="none">
+        <animate attributeName="r" from="6.5" to="9" dur="1.5s" begin="0s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" from="1" to="0" dur="1.5s" begin="0s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+  </svg>
+  

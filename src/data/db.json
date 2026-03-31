@@ -1,0 +1,312 @@
+{
+  "assets_by_group": [
+    {
+      "id": 2,
+      "name": "Primemover",
+      "assets": [
+        { "id": 1, "name": "48-01", "category": 20, "groupId": 2 },
+        { "id": 2, "name": "48-04", "category": 20, "groupId": 2 },
+        { "id": 3, "name": "48-05", "category": 20, "groupId": 2 },
+        { "id": 4, "name": "48-06", "category": 20, "groupId": 2 },
+        { "id": 5, "name": "48-07", "category": 20, "groupId": 2 },
+        { "id": 6, "name": "48-08", "category": 20, "groupId": 2 },
+        { "id": 7, "name": "48-09", "category": 20, "groupId": 2 },
+        { "id": 8, "name": "48-10", "category": 20, "groupId": 2 },
+        { "id": 9, "name": "48-12", "category": 20, "groupId": 2 },
+        { "id": 10, "name": "48-14", "category": 20, "groupId": 2 },
+        { "id": 11, "name": "48-15", "category": 20, "groupId": 2 },
+        { "id": 12, "name": "48-18", "category": 20, "groupId": 2 },
+        { "id": 13, "name": "48-20", "category": 20, "groupId": 2 },
+        { "id": 14, "name": "48-21", "category": 20, "groupId": 2 },
+        { "id": 15, "name": "48-22", "category": 20, "groupId": 2 },
+        { "id": 16, "name": "48-24", "category": 20, "groupId": 2 },
+        { "id": 17, "name": "48-25", "category": 20, "groupId": 2 },
+        { "id": 18, "name": "48-26", "category": 20, "groupId": 2 },
+        { "id": 19, "name": "48-27", "category": 20, "groupId": 2 },
+        { "id": 20, "name": "48-28", "category": 20, "groupId": 2 },
+        { "id": 21, "name": "48-30", "category": 20, "groupId": 2 },
+        { "id": 22, "name": "48-31", "category": 20, "groupId": 2 },
+        { "id": 23, "name": "48-32", "category": 20, "groupId": 2 },
+        { "id": 24, "name": "48-33", "category": 20, "groupId": 2 },
+        { "id": 25, "name": "48-34", "category": 20, "groupId": 2 },
+        { "id": 26, "name": "48-36", "category": 20, "groupId": 2 },
+        { "id": 27, "name": "48-39", "category": 20, "groupId": 2 },
+        { "id": 28, "name": "48-40", "category": 20, "groupId": 2 },
+        { "id": 29, "name": "48-41", "category": 20, "groupId": 2 },
+        { "id": 30, "name": "48-42", "category": 20, "groupId": 2 },
+        { "id": 31, "name": "48-43", "category": 20, "groupId": 2 },
+        { "id": 32, "name": "48-44", "category": 20, "groupId": 2 },
+        { "id": 33, "name": "48-46", "category": 20, "groupId": 2 },
+        { "id": 34, "name": "48-47", "category": 20, "groupId": 2 },
+        { "id": 35, "name": "48-48", "category": 20, "groupId": 2 },
+        { "id": 36, "name": "48-49", "category": 20, "groupId": 2 },
+        { "id": 37, "name": "48-50", "category": 20, "groupId": 2 },
+        { "id": 38, "name": "48-52", "category": 20, "groupId": 2 },
+        { "id": 39, "name": "48-53", "category": 20, "groupId": 2 },
+        { "id": 40, "name": "48-54", "category": 20, "groupId": 2 },
+        { "id": 41, "name": "48-56", "category": 20, "groupId": 2 },
+        { "id": 42, "name": "48-57", "category": 20, "groupId": 2 },
+        { "id": 43, "name": "48-61", "category": 20, "groupId": 2 },
+        { "id": 44, "name": "48-62", "category": 20, "groupId": 2 },
+        { "id": 45, "name": "48-63", "category": 20, "groupId": 2 },
+        { "id": 46, "name": "48-65", "category": 20, "groupId": 2 },
+        { "id": 47, "name": "48-66", "category": 20, "groupId": 2 },
+        { "id": 48, "name": "48-67", "category": 20, "groupId": 2 },
+        { "id": 49, "name": "48-68", "category": 20, "groupId": 2 },
+        { "id": 50, "name": "48-69", "category": 20, "groupId": 2 },
+        { "id": 51, "name": "48-70", "category": 20, "groupId": 2 },
+        { "id": 52, "name": "48-71", "category": 20, "groupId": 2 },
+        { "id": 53, "name": "48-73", "category": 20, "groupId": 2 },
+        { "id": 54, "name": "48-74", "category": 20, "groupId": 2 },
+        { "id": 55, "name": "48-75", "category": 20, "groupId": 2 },
+        { "id": 56, "name": "48-77", "category": 20, "groupId": 2 },
+        { "id": 57, "name": "48-78", "category": 20, "groupId": 2 },
+        { "id": 58, "name": "48-81", "category": 20, "groupId": 2 },
+        { "id": 59, "name": "48-82", "category": 20, "groupId": 2 },
+        { "id": 60, "name": "48-83", "category": 20, "groupId": 2 },
+        { "id": 61, "name": "48-84", "category": 20, "groupId": 2 },
+        { "id": 62, "name": "48-85", "category": 20, "groupId": 2 },
+        { "id": 63, "name": "48-86", "category": 20, "groupId": 2 },
+        { "id": 64, "name": "48-87", "category": 20, "groupId": 2 },
+        { "id": 65, "name": "48-88", "category": 20, "groupId": 2 },
+        { "id": 66, "name": "48-89", "category": 20, "groupId": 2 },
+        { "id": 67, "name": "48-91", "category": 20, "groupId": 2 },
+        { "id": 68, "name": "48-92", "category": 20, "groupId": 2 },
+        { "id": 69, "name": "48-94", "category": 20, "groupId": 2 },
+        { "id": 70, "name": "48-95", "category": 20, "groupId": 2 },
+        { "id": 71, "name": "48-96", "category": 20, "groupId": 2 },
+        { "id": 72, "name": "48-97", "category": 20, "groupId": 2 },
+        { "id": 73, "name": "48-99", "category": 20, "groupId": 2 },
+        { "id": 74, "name": "48-100", "category": 20, "groupId": 2 },
+        { "id": 75, "name": "48-101", "category": 20, "groupId": 2 },
+        { "id": 76, "name": "48-102", "category": 20, "groupId": 2 },
+        { "id": 77, "name": "48-103", "category": 20, "groupId": 2 },
+        { "id": 78, "name": "48-105", "category": 20, "groupId": 2 },
+        { "id": 79, "name": "48-106", "category": 20, "groupId": 2 },
+        { "id": 80, "name": "48-107", "category": 20, "groupId": 2 },
+        { "id": 81, "name": "48-108", "category": 20, "groupId": 2 },
+        { "id": 82, "name": "48-109", "category": 20, "groupId": 2 },
+        { "id": 83, "name": "48-110", "category": 20, "groupId": 2 },
+        { "id": 84, "name": "48-112", "category": 20, "groupId": 2 },
+        { "id": 85, "name": "48-114", "category": 20, "groupId": 2 },
+        { "id": 86, "name": "48-115", "category": 20, "groupId": 2 },
+        { "id": 87, "name": "48-116", "category": 20, "groupId": 2 },
+        { "id": 88, "name": "48-117", "category": 20, "groupId": 2 },
+        { "id": 89, "name": "48-118", "category": 20, "groupId": 2 },
+        { "id": 90, "name": "48-119", "category": 20, "groupId": 2 },
+        { "id": 91, "name": "48-120", "category": 20, "groupId": 2 },
+        { "id": 92, "name": "48-121", "category": 20, "groupId": 2 },
+        { "id": 93, "name": "48-122", "category": 20, "groupId": 2 },
+        { "id": 94, "name": "48-123", "category": 20, "groupId": 2 },
+        { "id": 95, "name": "48-124", "category": 20, "groupId": 2 },
+        { "id": 96, "name": "48-125", "category": 20, "groupId": 2 },
+        { "id": 97, "name": "48-126", "category": 20, "groupId": 2 },
+        { "id": 98, "name": "48-127", "category": 20, "groupId": 2 },
+        { "id": 99, "name": "48-128", "category": 20, "groupId": 2 },
+        { "id": 100, "name": "48-129", "category": 20, "groupId": 2 },
+        { "id": 101, "name": "48-130", "category": 20, "groupId": 2 },
+        { "id": 102, "name": "48-131", "category": 20, "groupId": 2 },
+        { "id": 103, "name": "48-133", "category": 20, "groupId": 2 },
+        { "id": 104, "name": "48-134", "category": 20, "groupId": 2 },
+        { "id": 105, "name": "48-135", "category": 20, "groupId": 2 },
+        { "id": 106, "name": "48-136", "category": 20, "groupId": 2 },
+        { "id": 107, "name": "48-137", "category": 20, "groupId": 2 },
+        { "id": 108, "name": "48-138", "category": 20, "groupId": 2 },
+        { "id": 109, "name": "48-139", "category": 20, "groupId": 2 },
+        { "id": 110, "name": "48-140", "category": 20, "groupId": 2 },
+        { "id": 111, "name": "48-146", "category": 20, "groupId": 2 },
+        { "id": 112, "name": "48-147", "category": 20, "groupId": 2 },
+        { "id": 113, "name": "48-149", "category": 20, "groupId": 2 },
+        { "id": 114, "name": "48-150", "category": 20, "groupId": 2 },
+        { "id": 115, "name": "48-151", "category": 20, "groupId": 2 },
+        { "id": 116, "name": "48-152", "category": 20, "groupId": 2 },
+        { "id": 117, "name": "48-153", "category": 20, "groupId": 2 },
+        { "id": 118, "name": "48-154", "category": 20, "groupId": 2 },
+        { "id": 119, "name": "48-155", "category": 20, "groupId": 2 },
+        { "id": 120, "name": "48-156", "category": 20, "groupId": 2 },
+        { "id": 121, "name": "48-157", "category": 20, "groupId": 2 },
+        { "id": 122, "name": "48-158", "category": 20, "groupId": 2 },
+        { "id": 123, "name": "48-159", "category": 20, "groupId": 2 },
+        { "id": 124, "name": "48-160", "category": 20, "groupId": 2 },
+        { "id": 125, "name": "48-161", "category": 20, "groupId": 2 },
+        { "id": 126, "name": "48-162", "category": 20, "groupId": 2 }
+      ]
+    },
+    {
+      "id": 1,
+      "name": "Utility",
+      "assets": [
+        { "id": 127, "name": "BACK HOE", "category": 1, "groupId": 1 },
+        { "id": 128, "name": "FORKLIFT(YELLOW)", "category": 1, "groupId": 1 },
+        { "id": 129, "name": "BOOM WHITE", "category": 17, "groupId": 1 },
+        { "id": 130, "name": "DUMPTRUCK #03", "category": 17, "groupId": 1 },
+        { "id": 131, "name": "DUMPTRUCK #04", "category": 17, "groupId": 1 },
+        { "id": 132, "name": "DUMPTRUCK #05", "category": 17, "groupId": 1 },
+        { "id": 133, "name": "DUMPTRUCK #06", "category": 17, "groupId": 1 },
+        { "id": 134, "name": "PORTERBONGO", "category": 17, "groupId": 1 }
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "id": 1,
+      "name": "48-22",
+      "group": "prime movers"
+    }
+  ],
+  "top-assets": [
+    {
+      "id": 1,
+      "name": "48-117",
+      "engine": "on",
+      "status": "online",
+      "movement": "moving",
+      "duration": "0 mins"
+    },
+    {
+      "id": 2,
+      "name": "48-98",
+      "engine": "on",
+      "status": "static",
+      "movement": "stopped",
+      "duration": "12 mins"
+    },
+    {
+      "id": 3,
+      "name": "48-74",
+      "engine": "on",
+      "status": "online",
+      "movement": "stopped",
+      "duration": "0 mins"
+    },
+    {
+      "id": 4,
+      "name": "48-86",
+      "engine": "off",
+      "status": "online",
+      "movement": "moving",
+      "duration": "30 mins"
+    },
+    {
+      "id": 5,
+      "name": "48-69",
+      "engine": "on",
+      "status": "online",
+      "movement": "moving",
+      "duration": "0 mins"
+    },
+    {
+      "id": 6,
+      "name": "48-82",
+      "engine": "off",
+      "status": "offline",
+      "movement": "stopped",
+      "duration": "8 hrs"
+    },
+    {
+      "id": 7,
+      "name": "48-100",
+      "engine": "on",
+      "status": "static",
+      "movement": "stopped",
+      "duration": "12 mins"
+    },
+    {
+      "id": 8,
+      "name": "48-64",
+      "engine": "on",
+      "status": "online",
+      "movement": "stopped",
+      "duration": "0 mins"
+    },
+    {
+      "id": 9,
+      "name": "48-109",
+      "engine": "off",
+      "status": "online",
+      "movement": "moving",
+      "duration": "30 mins"
+    },
+    {
+      "id": 10,
+      "name": "48-51",
+      "engine": "on",
+      "status": "online",
+      "movement": "moving",
+      "duration": "0 mins"
+    }
+  ],
+  "statistics": [
+    {
+      "id": 1,
+      "name": "Active Assets",
+      "value": 25
+    },
+    {
+      "id": 2,
+      "name": "Trips Detected",
+      "value": 13
+    },
+    {
+      "id": 3,
+      "name": "Geofence Triggered",
+      "value": 3
+    },
+    {
+      "id": 4,
+      "name": "Overspeeding",
+      "value": 4
+    }
+  ],
+  "events": [
+    {
+      "id": 1,
+      "asset": "48-64",
+      "event": "Overspeeding",
+      "type": "alarm",
+      "time": "09:30:00"
+    },
+    {
+      "id": 2,
+      "asset": "48-51",
+      "event": "Geofence Enter",
+      "type": "alarm",
+      "time": "10:32:12"
+    },
+    {
+      "id": 3,
+      "asset": "48-64",
+      "event": "Hard Cornering",
+      "type": "alarm",
+      "time": "11:01:11"
+    },
+    {
+      "id": 4,
+      "asset": "48-69",
+      "event": "Overspeeding",
+      "type": "alarm",
+      "time": "11:14:13"
+    },
+    {
+      "id": 5,
+      "asset": "48-100",
+      "event": "Power Cut",
+      "type": "alarm",
+      "time": "11:54:03"
+    },
+    {
+      "id": 6,
+      "asset": "48-64",
+      "event": "Overspeeding",
+      "type": "alarm",
+      "time": "12:10:14"
+    },
+    {
+      "id": 7,
+      "asset": "48-122",
+      "event": "Overspeeding",
+      "type": "alarm",
+      "time": "12:24:11"
+    }
+  ]
+}

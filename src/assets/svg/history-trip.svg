@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="14.454" height="18.468" viewBox="0 0 14.454 18.468">
+  <g id="Group_128" data-name="Group 128" transform="translate(-690.529 -456.5)">
+    <g id="Group_119" data-name="Group 119">
+      <path id="Path_99" data-name="Path 99" d="M18.4,122.375v13.086l6.727,4.289,6.727-4.289V122.375Z" transform="translate(672.63 334.625)" fill="rgba(255,255,255,0)" stroke="#fff" stroke-width="1"/>
+      <g id="Group_118" data-name="Group 118" transform="translate(59.136 -53.592)">
+        <g id="Group_117" data-name="Group 117" transform="translate(634.029 513.946)">
+          <g id="Group_115" data-name="Group 115" transform="translate(-0.265 2)">
+            <path id="Path_93" data-name="Path 93" d="M113.579,278.358a1.974,1.974,0,0,0-1.994,1.961c0,1.085,1.863,4.033,1.863,4.033.077.121.2.121.263,0,0,0,1.874-2.947,1.874-4.033a1.983,1.983,0,0,0-2.005-1.961Z" transform="translate(-111.585 -278.358)" fill="#fc6d22" fill-rule="evenodd"/>
+          </g>
+          <path id="Path_96" data-name="Path 96" d="M123.074,287.595l1.251.132,1.416-3.63,4.51.227a8.564,8.564,0,0,0,.45,1.039l-4.225-.036-1.24,3.761-2.853-.179c.208-.383.45-.836.691-1.314Z" transform="translate(-218.161 -214.88) rotate(-22)" fill="#fff" fill-rule="evenodd"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

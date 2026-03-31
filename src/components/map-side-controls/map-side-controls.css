@@ -1,0 +1,49 @@
+.map-side-control__container {
+  position: absolute;
+  top: 6.3rem;
+  right: 10px;
+  width: 60px;
+  z-index: 100;
+}
+
+.map-side-control-btn.addl>i {
+  font-size: 40px;
+}
+
+.map-side-control-btn.btn.btn-secondary {
+  width: 60px;
+  height: 60px;
+  color: var(--txt-color) !important;
+  background: rgba(36, 34, 36, 0.6) !important;
+  padding: 0;
+  margin-bottom: 10px;
+  border-top-left-radius: 10%;
+  border-top-right-radius: 10%;
+  border-bottom-left-radius: 10%;
+  border-bottom-right-radius: 10%;
+  border: 2px solid rgba(165, 165, 165, 0.15) !important;
+  border-radius: 20px;
+  /* box-shadow: 0 1px 15px rgb(0 0 0 / 20%), 0 1px 8px rgb(0 0 0 / 20%) !important; */
+}
+
+.map-side-control-btn.circle {
+  border-top-left-radius: 50% !important;
+  border-top-right-radius: 50% !important;
+  border-bottom-left-radius: 50% !important;
+  border-bottom-right-radius: 50% !important;
+}
+
+.map-side-control-btn.btn.btn-secondary:hover {
+  color: var(--second-color) !important;
+  background: rgba(36, 34, 36, 0.7) !important;
+}
+
+.map-side-control-btn.btn.btn-secondary > svg {
+  stroke: var(--txt-color);
+  fill: var(--txt-color);
+}
+
+.map-side-control-btn.btn.btn-secondary:hover > svg {
+  stroke: var(--second-color);
+  fill: var(--second-color);
+}

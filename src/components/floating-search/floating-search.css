@@ -1,0 +1,35 @@
+.floating-search {
+  position: absolute;
+  height: 65px;
+  width: 270px;
+  top: 6.3rem;
+  right: 15.5rem;
+  padding: 0 20px;
+  z-index: 50;
+}
+
+.floating-search input {
+    border: 2px solid rgba(165, 165, 165, 0.15);
+    background: rgba(36, 34, 36, 0.6);
+    border-radius: 2rem;
+}
+
+.floating-search input:focus {
+    color: var(--txt-color);
+    background: rgba(36, 34, 36, 0.6);
+    border: 2px solid rgba(165, 165, 165, 0.15);
+    box-shadow: none;
+}
+
+.search-icon {
+    font-size: 22px;
+    position: absolute;
+    top: 7px;
+    right: 2rem;
+    color: var(--main-bg);
+
+}
+
+.floating-search input::placeholder {
+    color: var(--txt-color);
+}
